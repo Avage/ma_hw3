@@ -1,0 +1,6 @@
+ed,n,CLV_mean,CLV_median,CLV_total,churn_risk_1y_mean
+Did not complete high school,204,4527.72,4799.86,923655.03,0.08
+High school degree,287,4226.23,4532.51,1212928.58,0.11
+Some college,209,4017.63,4176.22,839685.26,0.13
+College degree,234,3857.58,3931.03,902673.98,0.15
+Post-undergraduate degree,66,3827.61,3989.56,252622.0,0.14

@@ -1,0 +1,12 @@
+,0
+n_customers,1000.0
+horizon_months,72.0
+monthly_margin_assumption,100.0
+annual_discount_rate,0.1
+mean_CLV,4131.56484999263
+median_CLV,4309.281591558871
+total_CLV,4131564.84999263
+n_high_risk_(>=10pct_churn_1y),469.0
+high_risk_mean_CLV,3255.3563940135614
+expected_CLV_loss_next_year,402778.1423430072
+suggested_retention_budget_(50pct_of_loss),201389.0711715036
